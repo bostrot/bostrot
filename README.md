@@ -26,4 +26,7 @@ architecture, system integration & technical leadership by day, founder of
 💬 [Stack Overflow](https://stackoverflow.com/users/5237072/bostrot) ·
 ✉️ [eric@bostrot.com](mailto:eric@bostrot.com)
 
+## Chat
+Questions or ideas? Join the Matrix room for all bostrot projects: [#bostrot:matrix.aachen.dev](https://matrix.to/#/#bostrot:matrix.aachen.dev). Please report bugs as issues.
+
 <sub>Stats as of August 2026 — live versions on [erictrenkel.com](https://erictrenkel.com), refreshed daily by CI.</sub>
